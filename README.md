@@ -14,21 +14,16 @@
 
 ### 🙋‍♂️ Sobre mim
 
-Analista de Dados com 3 anos de experiência em startups de tecnologia e em projetos de educação pública desenvolvidos em parceria com o Ministério da Educação.
+Analista de Dados com 3 anos de experiência em startups de tecnologia e projetos educacionais. Atuo da extração ao dashboard, transformando dados dispersos em informação pronta para a tomada de decisão, com background em desenvolvimento full stack.
 
-Trabalho com extração, tratamento e modelagem de dados (SQL, Python, PostgreSQL) e com dashboards em Power BI, Looker Studio e Amazon QuickSight, transformando dados dispersos em visão consolidada para decisões de canal, aquisição de clientes e política educacional. Tenho background em desenvolvimento full stack, o que facilita a conversa direta com times de engenharia.
+### 🧠 Competências
 
-- 🎓 Análise e Desenvolvimento de Sistemas no IF Sertão Pernambucano
-- 📚 Estudando para a certificação **DP-600 (Fabric Analytics Engineer)**
-- 💬 Aberto a trocas sobre análise e engenharia de dados, BI e IA em produtos digitais
-
-### 📊 Principais resultados
-
-- **+80% de audiência** com dashboards de GTM (Looker Studio, PostgreSQL e Excel) que consolidaram as métricas por canal de distribuição
-- **~70% de redução no CAC** a partir de dashboards de comportamento de clientes com Amazon QuickSight e Athena
-- **+400 vídeos processados** por uma ferramenta de análise de vídeo com IA, com camada de dados e orquestração em Python, N8N, PostgreSQL e Redis
-- **Pipeline medalhão (bronze, silver e gold) no Databricks** substituindo a carga manual de planilhas no NEES
-- **Observatório de Equidade Educacional** (MEC/SEB com NEES/Ufal), plataforma em Django usada por gestores públicos para decisões de política educacional
+- **Análise e modelagem de dados** com SQL, Python e PostgreSQL
+- **ETL e pipelines** em arquitetura medalhão (bronze, silver e gold) com Databricks e dbt
+- **BI e visualização** com Power BI, Looker Studio e Amazon QuickSight
+- **Cloud e consulta de dados** na AWS com Amazon Athena
+- **IA e automação** com agentes em Python, orquestração no n8n e cache com Redis
+- **Desenvolvimento full stack** com Django, Django REST Framework, TypeScript e Next.js
 
 ### 📈 Dados e BI
 
