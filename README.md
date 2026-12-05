@@ -21,14 +21,14 @@ Analista de Dados com 3 anos de experiência em startups de tecnologia e projeto
 - **Análise e modelagem de dados** com SQL, Python e PostgreSQL
 - **ETL e pipelines** em arquitetura medalhão (bronze, silver e gold) com Databricks e dbt
 - **BI e visualização** com Power BI, Looker Studio e Amazon QuickSight
-- **Cloud e consulta de dados** na AWS com Amazon Athena
-- **IA e automação** com agentes em Python, orquestração no n8n e cache com Redis
+- **Cloud** com conhecimentos em AWS e Google Cloud
+- **IA e automação** com agentes em Python e orquestração no n8n
 - **Desenvolvimento full stack** com Django, Django REST Framework, TypeScript e Next.js
 
 ### 📈 Dados e BI
 
 <p>
-<img src="https://skillicons.dev/icons?i=py,postgres,aws,redis&theme=dark" alt="Python, PostgreSQL, AWS, Redis"/>
+<img src="https://skillicons.dev/icons?i=py,postgres,aws,gcp,redis&theme=dark" alt="Python, PostgreSQL, AWS, Google Cloud, Redis"/>
 </p>
 <p>
 <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks"/>
@@ -46,16 +46,6 @@ Analista de Dados com 3 anos de experiência em startups de tecnologia e projeto
 <p>
 <img src="https://skillicons.dev/icons?i=django,ts,js,nodejs,nextjs,react,flutter,git,github&theme=dark" alt="Django, TypeScript, JavaScript, Node.js, Next.js, React, Flutter, Git, GitHub"/>
 </p>
-
-### 💼 Experiência
-
-| Empresa | Cargo | Período |
-|---|---|---|
-| Crew of Builders | Analista de Dados | mai/2026 a nov/2026 |
-| Crew of Builders | AI Agent Builder | jan/2026 a jul/2026 |
-| NEES (Ufal) | Analista de Dados | jul/2026 a ago/2026 |
-| NEES (Ufal) | Full Stack Developer | nov/2023 a ago/2026 |
-| FACEPE / IFPE | Mobile Developer | projeto de extensão |
 
 ### 🔥 Atividade no GitHub
 
